@@ -1,0 +1,165 @@
+<!-- Author: Yoan Jimenez
+  Date: November 30, 2026
+  HTML for the Periph Guide reviews page, which includes the score table and review cards. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Reviews | Periph Guide</title>
+	<meta name="description" content="Scores and reviews for gaming keyboards, mice, headsets and controllers.">
+	<link rel="icon" href="../favicon.ico" sizes="any">
+	<link rel="icon" href="../images/favicon.png" type="image/png" sizes="32x32">
+	<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+	<link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="page-reviews">
+	<a class="skip" href="#main">Skip to content</a>
+
+	<header class="site-header">
+		<div class="wrap bar">
+			<a class="logo" href="../index.html"><img src="../images/logo-mark.png" alt="" width="56" height="56"><span class="logo-text">Periph <span class="g">Guide</span><span class="visually-hidden">: back to the home page</span></span></a>
+
+			<nav aria-label="Main navigation">
+				<ul>
+					<li><a href="../index.html">Home</a></li>
+					<li><a href="../reviews/index.html" aria-current="page">Reviews</a></li>
+					<li><a href="../review-mouse/index.html">Mouse Review</a></li>
+					<li><a href="../guide/index.html">Buying Guide</a></li>
+					<li><a href="../contact/index.html">Contact</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main id="main">
+		<div class="wrap">
+			<nav class="breadcrumb" aria-label="Breadcrumb">
+				<ol>
+					<li><a href="../index.html">Home</a></li>
+					<li aria-current="page">Reviews</li>
+				</ol>
+			</nav>
+
+			<section aria-labelledby="rev-title">
+				<h1 id="rev-title">Reviews</h1>
+				<p class="muted">Four products, tested for at least 40 hours each. Start with the table, then open a review.</p>
+				<div class="table-wrap">
+					<table>
+						<caption>Scores at a glance. Products with sample scores for class project.</caption>
+						<thead>
+							<tr>
+								<th scope="col">Model</th>
+								<th scope="col">Type</th>
+								<th scope="col">Score</th>
+								<th scope="col">Price</th>
+								<th scope="col">Best for</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<th scope="row"><a href="../review-mouse/index.html">Superlight</a></th>
+								<td data-label="Type">Wireless mouse</td>
+								<td data-label="Score">9.0</td>
+								<td data-label="Price">$119</td>
+								<td data-label="Best for">Fast shooters</td>
+							</tr>
+							<tr>
+								<th scope="row">Wooting 60HE+</th>
+								<td data-label="Type">Keyboard</td>
+								<td data-label="Score">8.5</td>
+								<td data-label="Price">$155</td>
+								<td data-label="Best for">Typing and gaming</td>
+							</tr>
+							<tr>
+								<th scope="row">MODDEDZONE BLUE Fire </th>
+								<td data-label="Type">Controller</td>
+								<td data-label="Score">8.0</td>
+								<td data-label="Price">$130</td>
+								<td data-label="Best for">Couch play</td>
+							</tr>
+							<tr>
+								<th scope="row">Artics Nova Pro</th>
+								<td data-label="Type"> Wireless Headset</td>
+								<td data-label="Score">8.3</td>
+								<td data-label="Price">$230</td>
+								<td data-label="Best for">Voice chat</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+
+			<section aria-labelledby="all-rev">
+				<h2 id="all-rev">All reviews</h2>
+				<div class="grid">
+					<article class="card" id="mice">
+						<img src="../images/mouse.png" alt="Superlight wireless mouse seen from above" width="800" height="500">
+						<div class="card-body">
+							<span class="score">9.0</span>
+							<h3>Superlight wireless mouse</h3>
+							<p>Light, accurate and long-lasting. My top pick this year.</p>
+							<a class="more" href="../review-mouse/index.html">Read the full review</a>
+						</div>
+					</article>
+
+					<article class="card" id="keyboards">
+						<img src="../images/keyboard.png" alt="Wooting 60HE+ keyboard with RGB lighting controlled through software" width="800" height="500">
+						<div class="card-body">
+							<span class="score">8.5</span>
+							<h3>Wooting 60HE+</h3>
+							<p>A compact board with a satisfying, quiet switch.</p>
+							<span class="muted">Full review coming soon</span>
+						</div>
+					</article>
+
+					<article class="card" id="controllers">
+						<img src="../images/controller.png" alt="Blue Fire PS5 controller" width="800" height="500">
+						<div class="card-body">
+							<span class="score">8.0</span>
+							<h3>Blue Fire controller</h3>
+							<p>Comfortable grip and a very reliable wireless link.</p>
+							<span class="muted">Full review coming soon</span>
+						</div>
+					</article>
+
+					<article class="card" id="headsets">
+						<img src="../images/headset.png" alt="Artics Nova Pro headset with a boom microphone" width="800" height="500">
+						<div class="card-body">
+							<span class="score">8.3</span>
+							<h3>Artics Nova Pro headset</h3>
+							<p>Clear voice chat and a comfortable fit for long sessions.</p>
+							<span class="muted">Full review coming soon</span>
+						</div>
+					</article>
+				</div>
+			</section>
+			<p class="backlinks">
+				<a href="../index.html">← Back to Home</a>
+				<a href="../guide/index.html">Not sure what to buy? Read the guide</a>
+			</p>
+		</div>
+	</main>
+
+	<footer class="site-footer">
+		<div class="wrap footer-grid">
+			<div>
+				<p><strong>Periph Guide</strong> · Gaming peripherals, tested by Yoan.</p>
+				<p>This is a site for my web page design course. Products, scores and prices are subject to change.</p>
+				<p>Email: <a href="mailto:yjime042@fiu.edu">yjime042@fiu.edu</a></p>
+			</div>
+
+			<nav aria-label="Footer navigation">
+				<ul>
+					<li><a href="../index.html">Home</a></li>
+					<li><a href="../reviews/index.html">Reviews</a></li>
+					<li><a href="../review-mouse/index.html">Mouse Review</a></li>
+					<li><a href="../guide/index.html">Buying Guide</a></li>
+					<li><a href="../contact/index.html">Contact</a></li>
+				</ul>
+			</nav>
+		</div>
+	</footer>
+</body>
+</html>
